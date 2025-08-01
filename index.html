@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thời tiết</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <input type="text" id="cityInput" placeholder="Nhập thành phố..." />
+    <button onclick="getWeather()">🔍</button>
+
+    <div class="weather-card" id="weatherBox">
+      <h2 id="cityName">Thành phố</h2>
+      <p id="description">Mô tả thời tiết</p>
+      <h1 id="temp">--°C</h1>
+      <p id="humidity">Độ ẩm: --%</p>
+      <p id="wind">Gió: -- m/s</p>
+    </div>
+  </div>
+
+  <!-- Axios -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
